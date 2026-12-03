@@ -80,5 +80,5 @@ Own hardware running Debian. It hosts my game servers and a few self-hosted serv
 ## Contact
 
 - E-mail: filip.fagerstrom@polarsystems.net
-- Discord: discord.com/users/1250010334744285190
+- Discord: https://discord.com/users/1250010334744285190
 - PolarSystems Discord: https://discord.gg/JUjhp4tD4j
