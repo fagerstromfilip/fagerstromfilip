@@ -43,33 +43,38 @@ Own hardware running Debian. It hosts my game servers and a few self-hosted serv
 
 ## What I know
 
+*Hover over an icon to see what I use it for.*
+
 ### Comfortable with
 
 <p>
-  <img src="https://skillicons.dev/icons?i=linux,debian,java,lua,cs,html,css&theme=dark" alt="Linux, Debian, Java, Lua, C#, HTML, CSS" />
-  &nbsp;
-  <img src="https://cdn.simpleicons.org/fedora" alt="Fedora" height="48" />&nbsp;
-  <img src="https://cdn.simpleicons.org/kde" alt="KDE Plasma" height="48" />&nbsp;
-  <img src="https://cdn.simpleicons.org/podman" alt="podman" height="48" />&nbsp;
-  <img src="https://cdn.simpleicons.org/fishshell" alt="fish" height="48" />
+  <img src="https://skillicons.dev/icons?i=linux&theme=dark" alt="Linux" title="Linux: what I use every day, on my computer and my server" />
+  <img src="https://skillicons.dev/icons?i=debian&theme=dark" alt="Debian" title="Debian: runs my server, services managed with systemd" />
+  <img src="https://cdn.simpleicons.org/fedora" alt="Fedora" title="Fedora: my desktop OS" height="48" />
+  <img src="https://cdn.simpleicons.org/kde" alt="KDE Plasma" title="KDE Plasma: my desktop environment" height="48" />
+  <img src="https://cdn.simpleicons.org/podman" alt="podman" title="podman: containers" height="48" />
+  <img src="https://cdn.simpleicons.org/fishshell" alt="fish" title="fish: my shell" height="48" />
+  <img src="https://skillicons.dev/icons?i=java&theme=dark" alt="Java" title="Java: PolarSystems" />
+  <img src="https://skillicons.dev/icons?i=kotlin&theme=dark" alt="Kotlin" title="Kotlin: PolarSystems" />
+  <img src="https://skillicons.dev/icons?i=lua&theme=dark" alt="Lua" title="Lua: PolarScript, which lets PolarManager control a Stormworks server" />
+  <img src="https://skillicons.dev/icons?i=git&theme=dark" alt="Git" title="Git: version control for all my projects" />
+  <img src="https://skillicons.dev/icons?i=cs&theme=dark" alt="C#" title="C#: learned in school" />
+  <img src="https://skillicons.dev/icons?i=html&theme=dark" alt="HTML" title="HTML: web pages" />
+  <img src="https://skillicons.dev/icons?i=css&theme=dark" alt="CSS" title="CSS: styling web pages" />
 </p>
-
-- **Linux:** Fedora with KDE Plasma on my computer, Debian on my server
-- **systemd** and **podman** for running and managing services
-- **fish** as my shell
-- **Lua:** PolarScript in PolarSystems
-- **Java:** PolarSystems
-- **C#**, **HTML** and **CSS**
 
 ### Learning
 
 <p>
-  <img src="https://skillicons.dev/icons?i=rust,js,ts,kotlin,py,bash,nginx,git,fastapi,sqlite&theme=dark" alt="Rust, JavaScript, TypeScript, Kotlin, Python, Bash, nginx, Git, FastAPI, SQLite" />
+  <img src="https://skillicons.dev/icons?i=rust&theme=dark" alt="Rust" title="Rust: learning right now" />
+  <img src="https://skillicons.dev/icons?i=js&theme=dark" alt="JavaScript" title="JavaScript: learning" />
+  <img src="https://skillicons.dev/icons?i=ts&theme=dark" alt="TypeScript" title="TypeScript: learning" />
+  <img src="https://skillicons.dev/icons?i=py&theme=dark" alt="Python" title="Python: learning, used for server services and the Discord bot (discord.py)" />
+  <img src="https://skillicons.dev/icons?i=bash&theme=dark" alt="Bash" title="Bash: learning, shell scripts for deployment" />
+  <img src="https://skillicons.dev/icons?i=nginx&theme=dark" alt="nginx" title="nginx: learning, web server and reverse proxy" />
+  <img src="https://skillicons.dev/icons?i=fastapi&theme=dark" alt="FastAPI" title="FastAPI: learning" />
+  <img src="https://skillicons.dev/icons?i=sqlite&theme=dark" alt="SQLite and SQL" title="SQLite and SQL: learning" />
 </p>
-
-- **Rust**, **JavaScript** and **TypeScript**
-- **Kotlin**, **Python**, **Bash** and **SQL**
-- **nginx**, **Git**, **FastAPI**, **SQLite** and **discord.py**
 
 ## Contact
 
