@@ -1,12 +1,10 @@
 # Filip Fagerström
 
-I'm Filip, born in Täby and living in Stockholm. I build PolarSystems, a platform for running Minecraft and Stormworks servers on your own hardware. It is made for people who want their game servers at home and want to control them from Discord.
+I'm Filip, a self-taught developer from Stockholm (born in Täby). I work mostly on Linux, and I build and run my own self-hosted systems. My main project is PolarSystems, a platform for running Minecraft and Stormworks servers on your own hardware and controlling them from Discord.
 
 ## About me
 
-I'm self-taught. I started with block programming in Scratch in school when I was around 8, making very simple things that moved around and rotated, and built from there. I also went to a Hello World! camp, where we tried a bit of everything, including 3D printing. Around 13 I started writing real code, Lua in Stormworks. The first thing I built could add two numbers together, and I kept going from there.
-
-What I like most is building things that run on their own and show real results. I want to understand the whole chain, from the SQL table and the shell script to nginx, systemd and the network. That is why I run my services on my own server at home instead of renting something.
+I started with block programming in Scratch in school when I was around 8, making very simple things that moved around and rotated, and built from there. I also went to a Hello World! camp, where we tried a bit of everything, including 3D printing. Around 13 I started writing real code, Lua in Stormworks. The first thing I built could add two numbers together, and I kept going from there.
 
 I prefer open source and building things together with other people.
 
@@ -15,6 +13,15 @@ My computer runs Fedora with KDE Plasma, and I use podman for containers. I'm in
 Right now I want to get better at CLI, Java, Lua and Rust. Rust is what I'm learning at the moment.
 
 Outside of code I play games, chat with friends and scroll Instagram and TikTok.
+
+## What I like to solve
+
+- Problems where I can't find an existing solution that fits me, so I build my own.
+- Being able to control my things from wherever I am.
+- Learning how something actually works, all the way down.
+- Things that run on their own and show real results.
+
+I want to understand the whole chain, from the SQL table and the shell script to nginx, systemd and the network. That is why I run my services on my own server at home instead of renting something.
 
 ## Projects
 
@@ -36,36 +43,33 @@ Own hardware running Debian. It hosts my game servers and a few self-hosted serv
 
 ## What I know
 
+### Comfortable with
+
 <p>
-  <img src="https://skillicons.dev/icons?i=kotlin,java,lua,py,rust,cs,ts,js,html,css,bash&theme=dark" alt="Languages" />
-</p>
-<p>
-  <img src="https://skillicons.dev/icons?i=linux,debian,nginx,git,fastapi,sqlite,discord&theme=dark" alt="Tools" />
-</p>
-<p>
+  <img src="https://skillicons.dev/icons?i=linux,debian,java,lua,cs,html,css&theme=dark" alt="Linux, Debian, Java, Lua, C#, HTML, CSS" />
+  &nbsp;
   <img src="https://cdn.simpleicons.org/fedora" alt="Fedora" height="48" />&nbsp;
   <img src="https://cdn.simpleicons.org/kde" alt="KDE Plasma" height="48" />&nbsp;
-  <img src="https://cdn.simpleicons.org/podman" alt="podman" height="48" />
+  <img src="https://cdn.simpleicons.org/podman" alt="podman" height="48" />&nbsp;
+  <img src="https://cdn.simpleicons.org/fishshell" alt="fish" height="48" />
 </p>
 
-**Backend and services**
-- Kotlin and Java: PolarSystems
-- Python: server services and the Discord bot, with FastAPI, discord.py and WebSockets
-- SQL: PolarSystems and SQLite
+- **Linux:** Fedora with KDE Plasma on my computer, Debian on my server
+- **systemd** and **podman** for running and managing services
+- **fish** as my shell
+- **Lua:** PolarScript in PolarSystems
+- **Java:** PolarSystems
+- **C#**, **HTML** and **CSS**
 
-**Systems and operations**
-- Linux: Fedora with KDE Plasma on my computer, Debian on the server
-- systemd, nginx and podman
-- Bash: shell scripts for operations and deployment
-- CI, tests and deployment for Linux and Windows
+### Learning
 
-**Scripting**
-- Lua: PolarScript in PolarSystems
+<p>
+  <img src="https://skillicons.dev/icons?i=rust,js,ts,kotlin,py,bash,nginx,git,fastapi,sqlite&theme=dark" alt="Rust, JavaScript, TypeScript, Kotlin, Python, Bash, nginx, Git, FastAPI, SQLite" />
+</p>
 
-**Also**
-- Rust: learning right now
-- C#: school
-- TypeScript, JavaScript, HTML and CSS: web
+- **Rust**, **JavaScript** and **TypeScript**
+- **Kotlin**, **Python**, **Bash** and **SQL**
+- **nginx**, **Git**, **FastAPI**, **SQLite** and **discord.py**
 
 ## Contact
 
