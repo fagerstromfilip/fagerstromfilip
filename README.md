@@ -49,9 +49,10 @@ Own hardware running Debian. It hosts my game servers and a few self-hosted serv
 
 <p>
   <img src="https://skillicons.dev/icons?i=linux&theme=dark" alt="Linux" title="Linux: what I use every day, on my computer and my server" />
-  <img src="https://skillicons.dev/icons?i=debian&theme=dark" alt="Debian" title="Debian: runs my server, services managed with systemd" />
+  <img src="https://skillicons.dev/icons?i=debian&theme=dark" alt="Debian" title="Debian: runs my server" />
   <img src="https://cdn.simpleicons.org/fedora" alt="Fedora" title="Fedora: my desktop OS" height="48" />
   <img src="https://cdn.simpleicons.org/kde" alt="KDE Plasma" title="KDE Plasma: my desktop environment" height="48" />
+  <img src="https://api.iconify.design/devicon/systemd.svg?height=48" alt="systemd" title="systemd: running and managing my services" height="48" />
   <img src="https://cdn.simpleicons.org/podman" alt="podman" title="podman: containers" height="48" />
   <img src="https://cdn.simpleicons.org/fishshell" alt="fish" title="fish: my shell" height="48" />
   <img src="https://skillicons.dev/icons?i=java&theme=dark" alt="Java" title="Java: PolarSystems" />
