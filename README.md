@@ -1,84 +1,158 @@
+<div align="center">
+
 # Filip Fagerström
 
-I'm Filip, a self-taught developer from Stockholm (born in Täby). I work mostly on Linux, and I build and run my own self-hosted systems. My main project is PolarSystems, a platform for running Minecraft and Stormworks servers on your own hardware and controlling them from Discord.
+### Junior developer · Backend, Linux & self-hosted systems · Stockholm, Sweden
 
-## About me
+**Looking for an internship or a junior role.**
 
-I started with block programming in Scratch in school when I was around 8, making very simple things that moved around and rotated, and built from there. I also went to a Hello World! camp, where we tried a bit of everything, including 3D printing. Around 13 I started writing real code, Lua in Stormworks. The first thing I built could add two numbers together, and I kept going from there.
+[![Email](https://img.shields.io/badge/Email-filip.fagerstrom%40polarsystems.net-D14836?style=for-the-badge&logo=maildotru&logoColor=white)](mailto:filip.fagerstrom@polarsystems.net)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/filip-fagerstr%C3%B6m-41741b2a7/)
+[![Discord](https://img.shields.io/badge/Discord-Message_me-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.com/users/1250010334744285190)
 
-I prefer open source and building things together with other people.
+[![Website](https://img.shields.io/badge/Website-polarsystems.net-1B1A18?style=for-the-badge&logo=googlechrome&logoColor=white)](https://www.polarsystems.net)
+[![Docs](https://img.shields.io/badge/Docs-docs.polarsystems.net-1B1A18?style=for-the-badge&logo=readthedocs&logoColor=white)](https://docs.polarsystems.net)
+[![Community](https://img.shields.io/badge/Community-Join_the_Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/JUjhp4tD4j)
 
-My computer runs Fedora with KDE Plasma, and I use podman for containers. I'm in the terminal nearly every day, but I don't mind a good GUI when it fits better.
+</div>
 
-Right now I want to get better at CLI, Java, Lua and Rust. Rust is what I'm learning at the moment.
+---
 
-Outside of code I play games, chat with friends and scroll Instagram and TikTok.
+I am a self-taught developer who builds complete systems and runs them: from the SQL migration and the Kotlin service to the systemd unit, the nginx config and the CI pipeline, on my own hardware.
 
-## What I like to solve
+## Tech stack
 
-- Problems where I can't find an existing solution that fits me, so I build my own.
-- Being able to control my things from wherever I am.
-- Learning how something actually works, all the way down.
-- Things that run on their own and show real results.
+**Languages**<br>
+![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
+![Lua](https://img.shields.io/badge/Lua-2C2D72?style=flat-square&logo=lua&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-003B57?style=flat-square&logo=sqlite&logoColor=white)
+![Shell](https://img.shields.io/badge/Shell-4EAA25?style=flat-square&logo=gnubash&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![C#](https://img.shields.io/badge/C%23-512BD4?style=flat-square&logo=dotnet&logoColor=white)
+![HTML](https://img.shields.io/badge/HTML-E34F26?style=flat-square&logo=html5&logoColor=white)
+![CSS](https://img.shields.io/badge/CSS-663399?style=flat-square&logo=css&logoColor=white)
 
-I want to understand the whole chain, from the SQL table and the shell script to nginx, systemd and the network. That is why I run my services on my own server at home instead of renting something.
+**Infrastructure & tooling**<br>
+![Linux](https://img.shields.io/badge/Linux-222222?style=flat-square&logo=linux&logoColor=white)
+![Debian](https://img.shields.io/badge/Debian-A81D33?style=flat-square&logo=debian&logoColor=white)
+![Fedora](https://img.shields.io/badge/Fedora-51A2DA?style=flat-square&logo=fedora&logoColor=white)
+![systemd](https://img.shields.io/badge/systemd-222222?style=flat-square)
+![nginx](https://img.shields.io/badge/nginx-009639?style=flat-square&logo=nginx&logoColor=white)
+![Podman](https://img.shields.io/badge/Podman-892CA0?style=flat-square&logo=podman&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
+![Gradle](https://img.shields.io/badge/Gradle-02303A?style=flat-square&logo=gradle&logoColor=white)
 
-## Projects
+**Currently learning**<br>
+![Rust](https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
 
-### PolarSystems
+## What I can do
 
-PolarSystems started as a Minecraft server for me and two friends. The alternatives were too poor, so I wrote my own. Since then it has grown to handle more servers and more games, and Discord is now where you control them.
+*Click a section to open it. The links go to real code.*
 
-A platform for running Minecraft and Stormworks servers on your own hardware. PolarSystems itself does not run on any cloud service.
+<details>
+<summary><b>⚙️ Backend development</b> · Kotlin, Java, SQL</summary>
+<br>
 
-- Written in Kotlin, Java, SQL and shell scripts.
-- PolarScript, written in Lua, lets PolarManager talk to and control a Stormworks server.
-- Tests, deployment and CI for Linux and Windows.
-- Discord works as a hub: from there you control and talk to several servers in different games.
-- The servers and the Discord integration communicate over WebSocket.
+- Multi-module Gradle project with shared libraries ([source](https://github.com/fagerstromfilip/PolarSystems/tree/rawhide/kt))
+- Discord bot with a local scam and spam scanner ([PolarBot](https://github.com/fagerstromfilip/PolarSystems/tree/rawhide/kt/polarbot))
+- Scanner engine as a separate library with no Discord dependency ([polar-scan](https://github.com/fagerstromfilip/PolarSystems/tree/rawhide/kt/polar-scan))
+- Versioned SQL migrations ([migrations](https://github.com/fagerstromfilip/PolarSystems/tree/rawhide/kt/polarbot/migrations))
+- Accounts and web dashboard ([polarweb](https://github.com/fagerstromfilip/PolarSystems/tree/rawhide/kt/polarweb), [account design](https://github.com/fagerstromfilip/PolarSystems-Backend/blob/main/docs/accounts-design.md))
 
-## My server
+</details>
 
-Own hardware running Debian. It hosts my game servers and a few self-hosted services, and it is backed up with snapshots.
+<details>
+<summary><b>🐧 Linux & operations</b> · systemd, nginx, shell</summary>
+<br>
 
-## What I know
+- systemd services, install and deploy scripts ([deploy](https://github.com/fagerstromfilip/PolarSystems/tree/rawhide/deploy))
+- nginx configuration with security headers ([nginx](https://github.com/fagerstromfilip/PolarSystems/tree/rawhide/deploy/nginx))
+- Backup tooling ([backup.sh](https://github.com/fagerstromfilip/PolarSystems/blob/rawhide/deploy/linux/backup.sh))
+- Installers for Linux, Windows and macOS ([install](https://github.com/fagerstromfilip/PolarSystems/tree/rawhide/install))
+- A self-hosted Debian server at home, backed up with snapshots
 
-*Hover over an icon to see what I use it for.*
+</details>
 
-### Comfortable with
+<details>
+<summary><b>✅ Testing, CI & security</b> · GitHub Actions</summary>
+<br>
 
-<p>
-  <img src="https://skillicons.dev/icons?i=linux&theme=dark" alt="Linux" title="Linux: what I use every day, on my computer and my server" />
-  <img src="https://skillicons.dev/icons?i=debian&theme=dark" alt="Debian" title="Debian: runs my server" />
-  <img src="https://cdn.simpleicons.org/fedora" alt="Fedora" title="Fedora: my desktop OS" height="48" />
-  <img src="https://cdn.simpleicons.org/kde" alt="KDE Plasma" title="KDE Plasma: my desktop environment" height="48" />
-  <img src="https://api.iconify.design/devicon/systemd.svg?height=48" alt="systemd" title="systemd: running and managing my services" height="48" />
-  <img src="https://cdn.simpleicons.org/podman" alt="podman" title="podman: containers" height="48" />
-  <img src="https://cdn.simpleicons.org/fishshell" alt="fish" title="fish: my shell" height="48" />
-  <img src="https://skillicons.dev/icons?i=java&theme=dark" alt="Java" title="Java: PolarSystems" />
-  <img src="https://skillicons.dev/icons?i=kotlin&theme=dark" alt="Kotlin" title="Kotlin: PolarSystems" />
-  <img src="https://skillicons.dev/icons?i=lua&theme=dark" alt="Lua" title="Lua: PolarScript, which lets PolarManager control a Stormworks server" />
-  <img src="https://skillicons.dev/icons?i=git&theme=dark" alt="Git" title="Git: version control for all my projects" />
-  <img src="https://skillicons.dev/icons?i=cs&theme=dark" alt="C#" title="C#: learned in school" />
-  <img src="https://skillicons.dev/icons?i=html&theme=dark" alt="HTML" title="HTML: web pages" />
-  <img src="https://skillicons.dev/icons?i=css&theme=dark" alt="CSS" title="CSS: styling web pages" />
-</p>
+- CI that builds and tests every module and lints shell and PowerShell ([ci.yml](https://github.com/fagerstromfilip/PolarSystems/blob/rawhide/.github/workflows/ci.yml))
+- Automated releases ([release.yml](https://github.com/fagerstromfilip/PolarSystems/blob/rawhide/.github/workflows/release.yml))
+- Browser tests, including accessibility and no-JavaScript checks ([browser-tests](https://github.com/fagerstromfilip/PolarSystems/tree/rawhide/kt/browser-tests))
+- Secret scanning with gitleaks, dependency updates with Dependabot ([security policy](https://github.com/fagerstromfilip/PolarSystems/blob/rawhide/SECURITY.md))
 
-### Learning
+</details>
 
-<p>
-  <img src="https://skillicons.dev/icons?i=rust&theme=dark" alt="Rust" title="Rust: learning right now" />
-  <img src="https://skillicons.dev/icons?i=js&theme=dark" alt="JavaScript" title="JavaScript: learning" />
-  <img src="https://skillicons.dev/icons?i=ts&theme=dark" alt="TypeScript" title="TypeScript: learning" />
-  <img src="https://skillicons.dev/icons?i=py&theme=dark" alt="Python" title="Python: learning, used for server services and the Discord bot (discord.py)" />
-  <img src="https://skillicons.dev/icons?i=bash&theme=dark" alt="Bash" title="Bash: learning, shell scripts for deployment" />
-  <img src="https://skillicons.dev/icons?i=nginx&theme=dark" alt="nginx" title="nginx: learning, web server and reverse proxy" />
-  <img src="https://skillicons.dev/icons?i=fastapi&theme=dark" alt="FastAPI" title="FastAPI: learning" />
-  <img src="https://skillicons.dev/icons?i=sqlite&theme=dark" alt="SQLite and SQL" title="SQLite and SQL: learning" />
-</p>
+<details>
+<summary><b>🎮 Lua & game integrations</b></summary>
+<br>
 
-## Contact
+- Stormworks server addon: vehicle limits, anti-lag, economy, moderation ([PolarScript](https://github.com/fagerstromfilip/PolarSystems/tree/rawhide/polarscript))
+- Lua test suite driven from Rust ([polarscript-tests](https://github.com/fagerstromfilip/PolarSystems/tree/rawhide/crates/polarscript-tests))
+- Connecting Minecraft and Stormworks servers to Discord ([PolarBridge](https://github.com/fagerstromfilip/PolarSystems/tree/rawhide/polarbridge))
 
-- E-mail: filip.fagerstrom@polarsystems.net
-- Discord: https://discord.com/users/1250010334744285190
-- PolarSystems Discord: https://discord.gg/JUjhp4tD4j
+</details>
+
+<details>
+<summary><b>🦀 Rust</b> · learning</summary>
+<br>
+
+- Terminal app for a support mailbox, with mouse and keyboard control ([polarsupport](https://github.com/fagerstromfilip/PolarSystems-Backend/tree/main/polarsupport))
+
+</details>
+
+<details>
+<summary><b>📝 Documentation</b></summary>
+<br>
+
+- Public documentation site with install, update, rollback and troubleshooting guides ([docs.polarsystems.net](https://docs.polarsystems.net))
+- [Contributing guide](https://github.com/fagerstromfilip/PolarSystems/blob/rawhide/CONTRIBUTING.md) and [changelog](https://github.com/fagerstromfilip/PolarSystems/blob/rawhide/CHANGELOG.md)
+
+</details>
+
+## Certificates
+
+| Certificate | Issuer |
+|---|---|
+| [**Microsoft Certified: Azure AI Fundamentals**](https://www.credly.com/badges/8c81126b-7aa1-448e-99a3-f2bc7c34861a) | Microsoft |
+| [Claude Code 101](https://academy.claude.com/verify/e1b1ff3dc009d1499b9b284b189c874b) | Claude Academy |
+| [Claude 101](https://academy.claude.com/verify/244105625d13100e0a7d89876dfa18d1) | Claude Academy |
+| [Introduction to Claude Cowork](https://academy.claude.com/verify/e8b2660fa97c19413d3aa005bcc47430) | Claude Academy |
+| [AI Capabilities and Limitations](https://academy.claude.com/verify/adffd110ba768e992bba30f7df91c704) | Claude Academy |
+
+## How I work
+
+- **I learn how things actually work**, all the way down.
+- **If no good solution exists, I build one.**
+- **I automate and verify:** tests, CI and repeatable deploys.
+- **I like open source** and building together with others.
+
+## Featured work
+
+| Project | What it is | Stack |
+|---|---|---|
+| [**PolarSystems**](https://github.com/fagerstromfilip/PolarSystems) | Open-source, self-hosted tools for running game communities | Kotlin · Java · Lua · SQL |
+| [**PolarSystems-Backend**](https://github.com/fagerstromfilip/PolarSystems-Backend) | Accounts service design and support mail client | Rust |
+| [**PolarSystems-Website**](https://github.com/fagerstromfilip/PolarSystems-Website) | Website, docs and go-live scripts | HTML · CSS · Python · Shell |
+
+<details>
+<summary><b>📖 My background</b></summary>
+<br>
+
+I started with Scratch in school at around 8, went to a Hello World! camp where I tried everything from code to 3D printing, and began writing real code around 13: Lua in Stormworks. My first program added two numbers. PolarSystems started as a Minecraft server for me and two friends, and grew from there.
+
+</details>
+
+---
+
+<div align="center">
+
+**Have an internship or a junior opening?** [Send me an email](mailto:filip.fagerstrom@polarsystems.net).
+
+</div>
