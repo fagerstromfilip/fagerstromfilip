@@ -21,6 +21,8 @@
 
 ## 👋 Profile
 
+I build [PolarSystems](https://github.com/fagerstromfilip/PolarSystems): a self-hosted, AGPL **Minecraft & Stormworks server manager** with a **Discord bot** ([www.polarsystems.net](https://www.polarsystems.net), [docs](https://docs.polarsystems.net)).
+
 I am a self-taught developer who designs, builds and operates complete systems on my own hardware: from the database migration and the Kotlin service to the systemd unit, the nginx configuration and the CI pipeline. AI is an integral part of how I work, within a defined review process.
 
 | 🎯 Focus | 🛠️ Main languages | 🌱 Learning |
@@ -117,7 +119,7 @@ I use AI daily, mainly Claude Code, for planning, implementation, testing and re
 
 - Stormworks server addon: vehicle limits, anti-lag, economy, moderation ([PolarScript](https://github.com/fagerstromfilip/PolarSystems/tree/rawhide/polarscript))
 - Lua test suite driven from Rust ([polarscript-tests](https://github.com/fagerstromfilip/PolarSystems/tree/rawhide/crates/polarscript-tests))
-- Connecting Minecraft and Stormworks servers to Discord ([PolarBridge](https://github.com/fagerstromfilip/PolarSystems/tree/rawhide/polarbridge))
+- Connecting Minecraft servers to Discord ([PolarBridge](https://github.com/fagerstromfilip/PolarSystems/tree/rawhide/polarbridge))
 
 </details>
 
@@ -161,8 +163,8 @@ I use AI daily, mainly Claude Code, for planning, implementation, testing and re
 
 | Project | What it is | Stack |
 |---|---|---|
-| [**PolarSystems**](https://github.com/fagerstromfilip/PolarSystems) | Open-source, self-hosted tools for running game communities | Kotlin · Java · Lua · SQL |
-| [**PolarSystems-Backend**](https://github.com/fagerstromfilip/PolarSystems-Backend) | Accounts service design and support mail client | Rust |
+| [**PolarSystems**](https://github.com/fagerstromfilip/PolarSystems) | Self-hosted Minecraft & Stormworks server manager and anti-scam Discord bot (AGPL) | Kotlin · Java · Lua · SQL |
+| [**PolarSystems-Backend**](https://github.com/fagerstromfilip/PolarSystems-Backend) | Accounts service and support mail client | Kotlin · Rust |
 | [**PolarSystems-Website**](https://github.com/fagerstromfilip/PolarSystems-Website) | Website, docs and go-live scripts | HTML · CSS · Python · Shell |
 
 <details>
